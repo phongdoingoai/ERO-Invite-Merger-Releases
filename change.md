@@ -1,0 +1,6 @@
+# Lịch sử phiên bản — ERO-Invite-Merger
+
+## [Version 1.0.0] - 2026-12-08: Phát hành chính thức v1.0.0
+- **Nền tảng trộn thư mời PDF-First & Diff/Patch (Wave 1):** Xóa tự động dòng mẫu `Kính gửi: ………`, bảo toàn đồ họa gốc & chữ ký số (`/AP` baking trước khi chuẩn hóa chữ ký lỗi), so sánh & vá nội dung PDF bảo vệ con dấu đỏ/chữ ký tay/giáp lai, định dạng Hanging-Indent Centered Block, 6 công cụ MCP headless (`--mcp`) và giao diện Desktop Studio (`pywebview`).
+- **Đóng gói chuẩn Windows, Hybrid Self-Updater & Tài liệu Word (Wave 2):** Đóng gói WiX v3.14 Per-User MSI (`ERO-Invite-Merger-1.0.0-windows-amd64.msi`) và bản chạy độc lập Portable (`ERO-Invite-Merger-1.0.0-windows-amd64-portable.exe`), dòng lệnh `--version`, tự kiểm tra `--self-test`, 2 tài liệu hướng dẫn Word (`Huong-dan-cai-dat-1.0.0.docx`, `Huong-dan-su-dung-1.0.0.docx`) và cơ chế tự cập nhật kiểm tra SHA-256 (GitHub Releases Zero-Code / Thư mục LAN-OneDrive / Tệp cục bộ).
+- **Nhận diện lời chào đã điền sẵn & Khoanh xóa thủ công (Wave 3):** Phân loại 2 tầng bảo vệ dòng `Kính gửi:` (mặc định giữ nguyên và hiển thị thanh xác nhận ở Bước 1 khi đã có tên đơn vị), công cụ **Khoanh xóa** trực tiếp trên bản xem trước PDF và cổng chặn va chạm vùng bảo vệ (`ProtectedZone` / `PROTECTED_ZONE_COLLISION`).
